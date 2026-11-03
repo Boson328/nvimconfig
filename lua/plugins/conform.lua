@@ -25,6 +25,7 @@ return {
 				css = { "prettier" },
 				nix = { "nixfmt" },
 				python = { "ruff_format", "ruff" },
+				haskell = { "fourmolu" },
 				-- 必要な言語を追加
 			},
 			format_on_save = {
