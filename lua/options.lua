@@ -37,6 +37,7 @@ elseif vim.fn.has("unix") == 1 then
 end
 
 vim.g.mapleader = " "
+vim.g.c_syntax_for_h = 1
 
 vim.o.winborder = "rounded"
 
