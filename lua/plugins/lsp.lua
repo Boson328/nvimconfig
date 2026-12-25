@@ -51,6 +51,7 @@ return {
 					client.server_capabilities.documentFormattingProvider = false
 					client.server_capabilities.documentRangeFormattingProvider = false
 				end,
+				filetypes = { "typescript", "javascript" },
 			}
 			vim.lsp.config.wgsl_analyzer = {}
 			vim.lsp.config.nil_ls = {}
