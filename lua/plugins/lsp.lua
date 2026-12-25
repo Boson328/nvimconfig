@@ -71,6 +71,9 @@ return {
 			vim.lsp.enable("wgsl_analyzer")
 			vim.lsp.enable("nil_ls")
 			vim.lsp.enable("slangd")
+			vim.lsp.enable("html")
+			vim.lsp.enable("cssls")
+			vim.lsp.enable("jsls")
 		end,
 	},
 }
